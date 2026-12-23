@@ -1,10 +1,13 @@
 # Machine Generated Disclosure Logos
 
 *The following was designed and written by a human being with love for the good people of this good Earth.*
+
 #
+
 To get high-quality and print-ready versions of these logos, and to support this project, feel free to check out this page at my store: 
 
 *[Chiron-Studios - Machine Generated Disclosure Logos](https://www.chiron-studios.com/products/machine-logos)*
+
 #
 
 With every passing day there are more unique machine generation based tools being used to help people create new works. Whether it's art, graphic design, music, video or application development, machine tooling is becoming more deeply integrated into workflows than ever before.
