@@ -4,7 +4,7 @@
 
 To get high-quality and print-ready versions of these logos, and to support this project, feel free to check out this page at my store: 
 
-*[Chiron-Studios](https://www.chiron-studios.com/products/machine-logos)*
+*[Chiron-Studios - Machine Generated Disclosure Logos](https://www.chiron-studios.com/products/machine-logos)*
 
 #
 
