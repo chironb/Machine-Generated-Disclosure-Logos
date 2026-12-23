@@ -1,8 +1,10 @@
 # Machine Generated Disclosure Logos
 
+*The following was designed and written by a human being with love for the good people of this good Earth.*
+
 <img src="Machine_Logos_All_With_Background_v03_150DPI.png" alt="All five Machine Generated Disclosure Logos">
 
-*The following was designed and written by a human being with love for the good people of this good Earth.*
+*These logos are transparent and designed such that they work on layouts for light-mode or dark-mode!*
 
 #
 
