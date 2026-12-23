@@ -1,6 +1,7 @@
 # Machine Generated Disclosure Logos
 
 *The following was designed and written by a human being with love for the good people of this good Earth.*
+#
 
 To get high-quality and print-ready versions of these logos, and to support this project, feel free to check out this page at my store: 
 
