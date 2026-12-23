@@ -22,7 +22,8 @@ You can download the logos and use them under the terms of the [CC BY-ND](https:
 
 # Overview
 
-1. HUMAN CRAFTED Primarily human-made with a modicum, or less, of machine content or influence. *Homemade:* *To be used when it's at least 90% human made content. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level1_Human_Crafted_150DPI.png?v=1793766080)*
+1. HUMAN CRAFTED Primarily human-made with a modicum, or less, of machine content or influence. *Homemade:* *To be used when it's at least 90% human made content. 
+![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level1_Human_Crafted_150DPI.png?v=1793766080)*
 2. UNGENERATED A work in which at least two-thirds is intentional human-created content. *Mostly Homemade:* *To be used when it's mostly human made content but where "HUMAN CRAFTED" cannot be used. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level2_Ungenerated_150DPI.png?v=1793766080)*
 3. MACHINE ASSISTED A balance between machine-generated and intentional human-created content. *Half-and-Half:* *To be used when there's approximately 50% direct human content creation. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level3_Machine_Assisted_150DPI.png?v=1793766080)*
 4. MACHINE ASSEMBLED Created with skilled human oversight and machine tools in which the majority of the final work is generated. *Generated with Great Skill and Care:* *To be used when it's mostly machine created, but, the human knows what they are doing, gave detailed specs, and reviewed the output such that the final work is of the highest possible quality. There should be no room for a person experiencing the content to question the human intentionality of the experience verses an aberration attributed to generated machine output. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level4_Machine_Assembled_150DPI.png?v=1793766080)*
