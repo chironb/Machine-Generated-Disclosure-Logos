@@ -1,5 +1,7 @@
 # Machine Generated Disclosure Logos
 
+<img src="Machine_Logos_All_With_Background_v03_150DPI.png" alt="All five Machine Generated Disclosure Logos">
+
 *The following was designed and written by a human being with love for the good people of this good Earth.*
 
 #
@@ -22,12 +24,68 @@ You can download the logos and use them under the terms of the [CC BY-ND](https:
 
 # Overview
 
-1. HUMAN CRAFTED Primarily human-made with a modicum, or less, of machine content or influence. *Homemade:* *To be used when it's at least 90% human made content. 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level1_Human_Crafted_150DPI.png?v=1793766080)*
-2. UNGENERATED A work in which at least two-thirds is intentional human-created content. *Mostly Homemade:* *To be used when it's mostly human made content but where "HUMAN CRAFTED" cannot be used. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level2_Ungenerated_150DPI.png?v=1793766080)*
-3. MACHINE ASSISTED A balance between machine-generated and intentional human-created content. *Half-and-Half:* *To be used when there's approximately 50% direct human content creation. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level3_Machine_Assisted_150DPI.png?v=1793766080)*
-4. MACHINE ASSEMBLED Created with skilled human oversight and machine tools in which the majority of the final work is generated. *Generated with Great Skill and Care:* *To be used when it's mostly machine created, but, the human knows what they are doing, gave detailed specs, and reviewed the output such that the final work is of the highest possible quality. There should be no room for a person experiencing the content to question the human intentionality of the experience verses an aberration attributed to generated machine output. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level4_Machine_Assembled_150DPI.png?v=1793766080)*
-5. MACHINE GENERATED Where directly experienced content is machine-generated with minimal creative human intentionality and awareness. *Totally Generated:* *To be used when it's mostly machine created, the human isn't skilled in this area, they didn't give it detailed specs, and they did not or cannot review the final presented work with the same degree of discernment that someone who is skilled in the area of creation would be able to provide. ![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level5_Machine_Generated_150DPI.png?v=1793766080)*
+<table>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level1_Human_Crafted_150DPI.png" width="220" alt="HUMAN CRAFTED logo"></td>
+<td valign="top">
+
+**1. HUMAN CRAFTED**
+
+Primarily human-made with a modicum, or less, of machine content or influence.
+
+*Homemade:* *To be used when it's at least 90% human made content.*
+
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level2_Ungenerated_150DPI.png" width="220" alt="UNGENERATED logo"></td>
+<td valign="top">
+
+**2. UNGENERATED**
+
+A work in which at least two-thirds is intentional human-created content.
+
+*Mostly Homemade:* *To be used when it's mostly human made content but where "HUMAN CRAFTED" cannot be used.*
+
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level3_Machine_Assisted_150DPI.png" width="220" alt="MACHINE ASSISTED logo"></td>
+<td valign="top">
+
+**3. MACHINE ASSISTED**
+
+A balance between machine-generated and intentional human-created content.
+
+*Half-and-Half:* *To be used when there's approximately 50% direct human content creation.*
+
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level4_Machine_Assembled_150DPI.png" width="220" alt="MACHINE ASSEMBLED logo"></td>
+<td valign="top">
+
+**4. MACHINE ASSEMBLED**
+
+Created with skilled human oversight and machine tools in which the majority of the final work is generated.
+
+*Generated with Great Skill and Care:* *To be used when it's mostly machine created, but, the human knows what they are doing, gave detailed specs, and reviewed the output such that the final work is of the highest possible quality. There should be no room for a person experiencing the content to question the human intentionality of the experience verses an aberration attributed to generated machine output.*
+
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level5_Machine_Generated_150DPI.png" width="220" alt="MACHINE GENERATED logo"></td>
+<td valign="top">
+
+**5. MACHINE GENERATED**
+
+Where directly experienced content is machine-generated with minimal creative human intentionality and awareness.
+
+*Totally Generated:* *To be used when it's mostly machine created, the human isn't skilled in this area, they didn't give it detailed specs, and they did not or cannot review the final presented work with the same degree of discernment that someone who is skilled in the area of creation would be able to provide.*
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -235,30 +293,58 @@ If someone ask if an artwork was "AI generated?" and the person isn't an artist,
 
 The following is a detailed description of the logos and the ideas that went into their creation.
 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level1_Human_Crafted_150DPI.png?v=1793766080)
+<table>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level1_Human_Crafted_150DPI.png" width="220" alt="HUMAN CRAFTED logo"></td>
+<td valign="top">
 
-HUMAN CRAFTED
+**HUMAN CRAFTED**
+
 This design features an illustration of two humans in a modified version of the figures found on the Pioneer Plaque originally by Linda Salzman Sagan for NASA and appeared on the Pioneer 10 and 11 spacecraft. The original drawings of the figures were based on drawings by Leonardo da Vinci and Greek sculptures. The illustration was created as outlines engraved on gold-anodized aluminum. It was intended to show a statistically relevant example of modern humanity to anyone who may encounter the probe in the future. I changed the figures to be equal in size and changed the stroke and fill colors to white-on-black and black-on-white. This brought more equality and balance to the design, as well as bringing it into alignment with the styling of the rest of the logos. They are surrounded by two laurels to evoke human accomplishment. It was my goal to make the logo organic and approachable to celebrate the act of human creation.
 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level2_Ungenerated_150DPI.png?v=1793766080)
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level2_Ungenerated_150DPI.png" width="220" alt="UNGENERATED logo"></td>
+<td valign="top">
 
-UNGENERATED
+**UNGENERATED**
+
 A prohibition sign encircles a stylized "AI" eye. In the early days of machine generated imagery the software often output eyes where the pupils were abnormally formed. Additionally the sparkles emoji has been used to denote AI companies and products. Therefore I designed an eye where the pupil is deliberately malformed but also resembles the sparkles emoji. I wanted this to show that the work is "not vibe-coded" or "not slop" since most of the content has been created by humans.
 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level3_Machine_Assisted_150DPI.png?v=1793766080)
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level3_Machine_Assisted_150DPI.png" width="220" alt="MACHINE ASSISTED logo"></td>
+<td valign="top">
 
-MACHINE ASSISTED
+**MACHINE ASSISTED**
+
 A diamond shape, often used to draw attention to something important, encircles two hands. The hand on the right is a stylized vector illustration based on the hand of God from the painting "The Birth of Adam" as found in the Sistine Chapel. In this context this is clearly the hand of humanity instead. On the left is a robotic hand, a stylized vector illustration, based on a NASA photograph presenting their robotic arm recreating the scene from "The Birth of Adam". In this context this is the hand of the machines as humanity reaches out in a similar act of creation. It was my desire to harken back to this renaissance imagery of creation while also showing humans and machines working together. The diamond sign is to make the viewer aware of the collaborative nature of the work in the same way that a serious substance can be used for productive purposes while making sure the handler is being cautious about its use.
 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level4_Machine_Assembled_150DPI.png?v=1793766080)
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level4_Machine_Assembled_150DPI.png" width="220" alt="MACHINE ASSEMBLED logo"></td>
+<td valign="top">
 
-MACHINE ASSEMBLED
+**MACHINE ASSEMBLED**
+
 A diamond shape, often used to draw attention to something important, encircles a stylized vector illustration of the sparkles emoji. This emoji has been used to denote AI companies and products. This logo represents content that has been almost entirely assembled by a machine generation, but, has a very strong human element to the entire process. This logo was created to make it clear that the work is largely machine generated. However, since there is a big distinction between "MACHINE ASSISTED" and "MACHINE GENERATED", this logo tries to lean softly in the "alert" direction.
 
-![](https://cdn.shopify.com/s/files/1/0674/1262/3589/files/Machine_Logos_Level5_Machine_Generated_150DPI.png?v=1793766080)
+</td>
+</tr>
+<tr>
+<td width="240" valign="top"><img src="Machine_Logos_Level5_Machine_Generated_150DPI.png" width="220" alt="MACHINE GENERATED logo"></td>
+<td valign="top">
 
-MACHINE GENERATED
+**MACHINE GENERATED**
+
 A downward-pointing triangle encloses a stylized "AI" eye. This eye combines the sparkles emoji with the often malformed pupils found in AI generated imagery of the mid-2020s. This is the same "AI" eye imagery found in the "UNGENERATED" logo, but in this context, is clearly showing it's presence front and center. The downward-pointing triangle is often used as "yield" in traffic signage. In this design I wanted to show the "AI" eye out in front within a yield sign, to communicate to the viewer that the content was clearly machine-generated, with the human giving way to the machine. My goal is to illustrate that in this case the human content creator is yielding their intentionality and awareness to the machine, and, that the viewer is similarly alerted to their own yielding to the machine when engaging this content.
+
+</td>
+</tr>
+</table>
 
 ---
 
